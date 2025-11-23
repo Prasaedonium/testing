@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sebbo.net//ical-generator//EN
+BEGIN:VEVENT
+UID:5d7e9547-c92f-4066-886c-503961a7a165
+SEQUENCE:0
+DTSTAMP:20251123T195243Z
+DTSTART:20251125T020000Z
+DTEND:20251125T020000Z
+SUMMARY:Meet & Greet
+LOCATION:Discord: 🗽 English Learning server\, General
+DESCRIPTION:Tendremos un meet and greet mañana a las 8pm. Será para conocernos un poco más y explicar la dinámica, también para ver quienes asisten y así planear las clases. No faltes!
+END:VEVENT
+END:VCALENDAR
